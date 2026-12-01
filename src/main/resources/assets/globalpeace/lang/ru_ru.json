@@ -1,0 +1,11 @@
+{
+	"globalpeace.config.title": "Global Peace",
+	"globalpeace.config.global_chat": "Глобальный чат %s",
+	"globalpeace.config.join_leave": "Вход/выход игроков",
+	"globalpeace.config.state.hidden": "Скрыт",
+	"globalpeace.config.state.shown": "Показан",
+	"globalpeace.config.state.hidden_plural": "Скрыты",
+	"globalpeace.config.state.shown_plural": "Показаны",
+	"globalpeace.config.description": "Глобальный чат: строки с тегом %s в начале, например «[Мир: Торговля] [G] Ник: текст».\nВход/выход: строки вида «[+] Ник» и «[-] Ник».",
+	"globalpeace.config.hidden_count": "Скрыто за эту сессию: %s"
+}

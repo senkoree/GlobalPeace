@@ -1,0 +1,11 @@
+{
+	"globalpeace.config.title": "Global Peace",
+	"globalpeace.config.global_chat": "Global chat %s",
+	"globalpeace.config.join_leave": "Join/leave messages",
+	"globalpeace.config.state.hidden": "Hidden",
+	"globalpeace.config.state.shown": "Shown",
+	"globalpeace.config.state.hidden_plural": "Hidden",
+	"globalpeace.config.state.shown_plural": "Shown",
+	"globalpeace.config.description": "Global chat: lines whose leading tags include %s, e.g. \"[World: Trade] [G] Name: text\".\nJoin/leave: lines like \"[+] Name\" and \"[-] Name\".",
+	"globalpeace.config.hidden_count": "Hidden this session: %s"
+}

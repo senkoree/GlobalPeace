@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "globalpeace",
+	"version": "${version}",
+	"name": "Global Peace",
+	"description": "Hides global chat ([G]) messages. Toggle it in Mod Menu.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.globalpeace.GlobalPeaceClient"
+		],
+		"modmenu": [
+			"net.globalpeace.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

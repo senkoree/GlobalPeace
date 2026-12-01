@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+# keep the wrapper jar: ./gradlew needs it
+!gradle/wrapper/gradle-wrapper.jar
+
+# Fabric / Loom dev environment (runClient world, logs, configs)
+run/
+remappedSrc/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+*.launch
+.settings/
+.classpath
+.project
+
+# VS Code
+.vscode/
+bin/
+
+# Java crash dumps and profiler output
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
